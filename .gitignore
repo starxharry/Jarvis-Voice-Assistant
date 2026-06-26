@@ -1,0 +1,11 @@
+.env
+# Security
+.env
+
+# Python Cache (Junk files)
+__pycache__/
+
+# Temporary Test Files
+client.py
+testing.py
+webtest.py

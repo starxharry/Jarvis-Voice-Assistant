@@ -1,0 +1,13 @@
+google-genai
+SpeechRecognition
+pyttsx3
+pyaudio
+pocketsphinx
+requests
+python-docx
+selenium
+python-dotenv
+pypdf
+reportlab
+PyAutoGUI
+pyperclip
