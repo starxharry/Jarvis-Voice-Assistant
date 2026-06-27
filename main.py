@@ -1,14 +1,13 @@
-import speech_recognition as sr
-import webbrowser
-import pyttsx3
-import pocketsphinx
-import musicLibrary
-import requests
-import json
-from google import genai
-from dotenv import load_dotenv
-import os
-load_dotenv()
+import speech_recognition as sr  # It will capture my voice and convert it into text
+import webbrowser # To open links
+import pyttsx3 # It will convert text to speech. 
+import musicLibrary # Function I made for a list o music videos
+import requests # To send requests to interact with an external api 
+import json # It formats data returned by web api
+from google import genai  # To use gemini 
+from dotenv import load_dotenv # To load my api key
+import os   # To interact with OS
+load_dotenv() # It will load my  api key secretly 
 # import gTTs # USE gTTs if I have to use jarvis on big level
 recognizer = sr.Recognizer()
 # engine = pyttsx3 here so audio drivers remains stable
@@ -94,9 +93,9 @@ if __name__ == "__main__":
                 print(" Speak something : ")
                 audio = r.listen(source,timeout = 2,)#phrase_time_limit =1)
                 print("Recognizing")
-            # print("jarvis thinks you spoke : " + r.recognize_sphinx(audio) )
             word = r.recognize_google(audio)
             print(word)
+            # For activation of jarvis
             if "jarvis" in word.lower():
                 speak("Yeah what's up")
                 while True:
